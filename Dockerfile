@@ -1,5 +1,5 @@
 #==============================================================================
-FROM python:3.14-slim AS builder
+FROM python:3.15-slim AS builder
 
 WORKDIR /pygeoapi
 
@@ -26,7 +26,7 @@ RUN uv sync --frozen --no-dev --no-editable \
     $([ "$INSTALL_DEBUGPY" = "true" ] && echo "--group debug")
 
 #==============================================================================
-FROM python:3.14-slim AS production
+FROM python:3.15-slim AS production
 
 WORKDIR /pygeoapi
 

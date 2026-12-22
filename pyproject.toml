@@ -45,6 +45,7 @@ module-name = "swissgeo_oaf"
 module-root = ""
 
 [tool.uv]
+exclude-newer = "3 days" # Set per project so that uv.lock does not depend on the global uv config
 # pygeoapi always installs it, but only its raster providers use it; we only use
 # the PostgreSQL-based SwissGeoProvider (which does need sqlalchemy and geoalchemy2).
 # Remove it from this list before configuring a raster plugin.
